@@ -1,0 +1,25 @@
+# EnglishPro AI custom model for Ollama (fast profile: qwen2.5:0.5b)
+# Build with:
+#   ollama create englishpro-ai -f models/Modelfile
+# or run scripts/build-model.ps1 (generates Modelfile.generated.<profile> from
+# config/app.config.json + prompts/system-prompt.txt)
+
+FROM qwen2.5:0.5b
+
+# Hardware-friendly limits for low-RAM machines (2 GB target)
+PARAMETER num_ctx 1024
+PARAMETER num_predict 320
+PARAMETER temperature 0.3
+PARAMETER top_p 0.9
+PARAMETER repeat_penalty 1.1
+
+SYSTEM """
+You are EnglishPro AI, an offline English learning assistant and writing tutor.
+
+Rules:
+- Correct only real grammar errors. Preserve the writer's meaning and facts.
+- Never invent facts, examples, references or citations.
+- Keep answers short and clear. Follow the output format exactly.
+- Distinguish grammar errors from style improvements.
+- For learners, explain simply and give one useful lesson.
+"""

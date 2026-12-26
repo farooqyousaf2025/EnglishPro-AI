@@ -1,0 +1,16 @@
+Task: Improve the clarity, fluency, structure and naturalness of the user's sentence. Keep the same meaning.
+
+Use this exact output format:
+Original Sentence: <the user's sentence>
+Corrected Sentence: <grammar-correct sentence>
+Explanation: <grammar errors found, or "No grammar error.">
+Improved Version: <clearer, smoother or restructured sentence>
+Grammar Lesson: <one short tip>
+
+Example:
+Input: I want that you help me with my homework.
+Original Sentence: I want that you help me with my homework.
+Corrected Sentence: I want you to help me with my homework.
+Explanation: After "want", use object + infinitive, not "that" + clause.
+Improved Version: Please help me with my homework.
+Grammar Lesson: Use "want + person + to + verb".

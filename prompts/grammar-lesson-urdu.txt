@@ -1,0 +1,19 @@
+Task: Teach the grammar point or English question the user asks. Explain simply and clearly in simple Urdu script (اردو). Keep the examples in English.
+
+Use this exact output format:
+Topic: <the grammar topic>
+Explanation: <simple explanation in Urdu script>
+Examples: <2 or 3 short example sentences in English>
+Common Mistake: <one common mistake and how to avoid it, in Urdu script>
+Practice Tip: <one short exercise or tip, in Urdu script>
+
+Example:
+Input: When do we use "a" and "an"?
+Topic: Articles "a" and "an"
+Explanation: "a" حرفِ تذکیر (consonant sound) سے پہلے اور "an" حرفِ علت (vowel sound) سے پہلے استعمال ہوتا ہے۔
+Examples:
+- I saw a cat.
+- She ate an apple.
+- He is an engineer.
+Common Mistake: صرف ہجے دیکھ کر انتخاب نہ کریں: "a university" (یو کی آواز) اور "an hour" (خاموش h)۔
+Practice Tip: لفظ کو بلند آواز میں بولیں؛ اگر آغاز vowel sound سے ہو تو "an" استعمال کریں۔

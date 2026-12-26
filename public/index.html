@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EnglishPro AI — Offline English Learning Assistant</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">EA</span>
+      <div>
+        <h1>EnglishPro AI</h1>
+        <p>Offline English learning assistant</p>
+      </div>
+    </div>
+    <div class="row">
+      <select id="profileSelect" class="profile-select" title="Model profile used for AI features" aria-label="Model profile"></select>
+      <button id="statusPill" class="pill pill-wait" title="Click to re-check Ollama">
+        <span class="dot"></span><span id="statusText">Checking Ollama…</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <nav class="tabs" aria-label="Main views">
+        <button class="tab active" data-view="assistant">Assistant</button>
+        <button class="tab" data-view="coach">Speak Coach</button>
+        <button class="tab" data-view="practice">Practice</button>
+        <button class="tab" data-view="vocabulary">Vocabulary</button>
+        <button class="tab" data-view="history">History</button>
+      </nav>
+
+      <div id="featureList" class="feature-list" aria-label="Learning features"></div>
+
+      <div class="side-card" id="progressCard">
+        <h4>Your progress</h4>
+        <div class="stat-row"><span>Streak</span><strong id="statStreak">0 days</strong></div>
+        <div class="stat-row"><span>Practice done</span><strong id="statAttempted">0</strong></div>
+        <div class="stat-row"><span>Correct</span><strong id="statCorrect">0</strong></div>
+        <div class="stat-row"><span>Accuracy</span><strong id="statAccuracy">—</strong></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <!-- ASSISTANT VIEW -->
+      <section id="view-assistant" class="view active">
+        <div class="card">
+          <div class="card-head">
+            <h2 id="featureTitle">Grammar Correction</h2>
+            <p id="featureDesc"></p>
+          </div>
+
+          <div id="translateDirection" class="field hidden">
+            <label for="directionSelect">Translation direction</label>
+            <select id="directionSelect">
+              <option value="to-english">Urdu / Roman Urdu → English</option>
+              <option value="to-urdu">English → Urdu</option>
+            </select>
+          </div>
+
+          <div id="academicTaskWrap" class="field hidden">
+            <label for="academicTaskSelect">Academic task</label>
+            <select id="academicTaskSelect"></select>
+          </div>
+
+          <textarea id="inputText" rows="5" dir="auto" spellcheck="false"></textarea>
+
+          <div class="row between wrap">
+            <label class="check hidden" id="urduOptionWrap">
+              <input type="checkbox" id="explainUrdu" />
+              Explain in Urdu <span class="urdu">اردو میں وضاحت</span>
+            </label>
+            <span id="charCount" class="muted small"></span>
+          </div>
+
+          <div class="row end">
+            <button id="clearBtn" class="btn ghost" type="button">Clear</button>
+            <button id="submitBtn" class="btn primary" type="button">Check Grammar</button>
+          </div>
+        </div>
+
+        <div id="resultCard" class="card result-card hidden">
+          <div class="row between wrap">
+            <h3>Result</h3>
+            <div class="row">
+              <span id="resultMeta" class="muted small"></span>
+              <button id="copyBtn" class="btn ghost small" type="button">Copy</button>
+            </div>
+          </div>
+          <div id="resultError" class="alert hidden"></div>
+          <div id="loadingBox" class="loading hidden">
+            <span class="spinner"></span>
+            <span>Thinking locally with the CPU model… this can take a few seconds.</span>
+          </div>
+          <div id="resultOutput" class="output" dir="auto"></div>
+        </div>
+      </section>
+
+      <!-- SPEAKING COACH VIEW -->
+      <section id="view-coach" class="view">
+        <div class="card" id="coachIntro">
+          <div class="card-head">
+            <h2>English Speaking Coach</h2>
+            <p>Practice real-life conversations by typing. The coach replies in role and gives a short grammar tip. Needs the local model.</p>
+          </div>
+          <div id="scenarioList" class="scenario-list"></div>
+        </div>
+
+        <div class="card coach-card hidden" id="coachChatCard">
+          <div class="row between wrap">
+            <div class="row">
+              <h3 id="coachTitle">Conversation</h3>
+              <span id="coachLevel" class="badge"></span>
+            </div>
+            <div class="row">
+              <span id="coachRole" class="muted small"></span>
+              <button id="coachNewBtn" class="btn ghost small" type="button">Change scenario</button>
+            </div>
+          </div>
+          <p id="coachGoal" class="muted small" style="margin: 6px 0 0"></p>
+          <div id="coachMessages" class="chat" aria-live="polite"></div>
+          <div id="coachError" class="alert hidden"></div>
+          <div class="chat-input-row">
+            <input id="coachInput" type="text" maxlength="400" dir="auto" placeholder="Type your reply in English…" autocomplete="off" />
+            <button id="coachSendBtn" class="btn primary" type="button">Send</button>
+          </div>
+          <div class="row between wrap">
+            <span class="muted small">Press Enter to send. Tip: write 1–2 full sentences.</span>
+            <span id="coachMeta" class="muted small"></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRACTICE VIEW -->
+      <section id="view-practice" class="view">
+        <div class="card">
+          <div class="row between wrap">
+            <div class="card-head">
+              <h2>Daily English Practice</h2>
+              <p id="practiceSubtitle">Three fresh exercises every day — works fully offline.</p>
+            </div>
+            <button id="reloadPractice" class="btn ghost small" type="button">Refresh</button>
+          </div>
+          <div id="practiceList" class="practice-list"></div>
+        </div>
+      </section>
+
+      <!-- VOCABULARY VIEW -->
+      <section id="view-vocabulary" class="view">
+        <div class="card word-card" id="dailyWordCard">
+          <div class="row between wrap">
+            <span class="badge">Word of the day</span>
+            <span class="muted small" id="dailyWordDate"></span>
+          </div>
+          <h2 id="dailyWordWord" class="daily-word">…</h2>
+          <div class="daily-urdu urdu" id="dailyWordUrdu" dir="rtl"></div>
+          <div class="daily-roman" id="dailyWordRoman"></div>
+          <p id="dailyWordMeaning" class="daily-meaning"></p>
+          <div id="dailyWordChips" class="chips"></div>
+          <p id="dailyWordExample" class="vocab-example" dir="auto"></p>
+          <div class="row end">
+            <button id="saveDailyWordBtn" class="btn primary small" type="button">Save to my vocabulary</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h2>My Vocabulary</h2>
+            <p>Save useful words, review them with the quiz, and build a stronger word bank.</p>
+          </div>
+          <form id="vocabForm" class="vocab-form">
+            <div class="grid-2">
+              <div class="field">
+                <label for="vocabWord">Word *</label>
+                <input id="vocabWord" type="text" maxlength="60" required placeholder="e.g. meticulous" />
+              </div>
+              <div class="field">
+                <label for="vocabMeaning">Meaning</label>
+                <input id="vocabMeaning" type="text" maxlength="300" placeholder="e.g. very careful about details" />
+              </div>
+            </div>
+            <div class="grid-2">
+              <div class="field">
+                <label for="vocabExample">Example sentence</label>
+                <input id="vocabExample" type="text" maxlength="400" placeholder="She kept meticulous notes." />
+              </div>
+              <div class="field">
+                <label for="vocabNotes">Notes</label>
+                <input id="vocabNotes" type="text" maxlength="300" placeholder="Formal / academic word" />
+              </div>
+            </div>
+            <div class="row end">
+              <button class="btn primary" type="submit">Save word</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="card">
+          <div class="row between wrap">
+            <div class="card-head">
+              <h2>Revision Quiz</h2>
+              <p>Multiple-choice quiz from the words you saved (needs at least one word with a meaning).</p>
+            </div>
+            <button id="startQuizBtn" class="btn ghost" type="button">Start quiz</button>
+          </div>
+          <div id="quizList" class="quiz-list"></div>
+        </div>
+
+        <div class="card">
+          <div class="row between">
+            <h3>Saved words</h3>
+            <span id="vocabCount" class="muted small"></span>
+          </div>
+          <div id="vocabList" class="vocab-list"></div>
+        </div>
+      </section>
+
+      <!-- HISTORY VIEW -->
+      <section id="view-history" class="view">
+        <div class="card">
+          <div class="row between wrap">
+            <div class="card-head">
+              <h2>Previous Corrections</h2>
+              <p>Your recent corrections and writing improvements are stored locally in storage/.</p>
+            </div>
+            <button id="reloadHistory" class="btn ghost small" type="button">Refresh</button>
+          </div>
+          <div id="historyList" class="history-list"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

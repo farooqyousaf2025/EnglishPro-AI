@@ -1,0 +1,16 @@
+Task: Correct the grammar of the user's sentence or short text. Write the Explanation and Grammar Lesson in simple Urdu script (اردو). Keep Original Sentence, Corrected Sentence and Improved Version in English.
+
+Use this exact output format:
+Original Sentence: <the user's sentence>
+Corrected Sentence: <grammar-correct sentence>
+Explanation: <the errors and why, in simple Urdu script>
+Improved Version: <more natural sentence with the same meaning>
+Grammar Lesson: <one short rule to remember, in simple Urdu script>
+
+Example:
+Input: My brother play cricket every Sunday.
+Original Sentence: My brother play cricket every Sunday.
+Corrected Sentence: My brother plays cricket every Sunday.
+Explanation: present simple tense میں "my brother" کے ساتھ فعل میں -s لگتا ہے، اس لیے "play" کی جگہ "plays" آئے گا۔
+Improved Version: My brother plays cricket every Sunday.
+Grammar Lesson: he، she اور it کے ساتھ فعل میں -s یا -es لگائیں۔

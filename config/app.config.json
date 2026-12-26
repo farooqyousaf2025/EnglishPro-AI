@@ -1,0 +1,36 @@
+{
+  "appName": "EnglishPro AI",
+  "port": 3000,
+  "host": "127.0.0.1",
+  "ollama": {
+    "url": "http://127.0.0.1:11434",
+    "model": "englishpro-ai",
+    "baseModel": "qwen2.5:0.5b",
+    "numCtx": 1024,
+    "temperature": 0.3,
+    "topP": 0.9,
+    "numPredict": 320,
+    "keepAlive": "10m",
+    "timeoutMs": 240000,
+    "profiles": {
+      "fast": {
+        "label": "Fast (0.5B)",
+        "model": "englishpro-ai",
+        "baseModel": "qwen2.5:0.5b",
+        "numCtx": 1024,
+        "outputScale": 1
+      },
+      "quality": {
+        "label": "Quality (1.5B)",
+        "model": "englishpro-ai-1.5b",
+        "baseModel": "qwen2.5:1.5b",
+        "numCtx": 2048,
+        "outputScale": 1.5
+      }
+    }
+  },
+  "storage": {
+    "dir": "storage",
+    "maxInputChars": 2500
+  }
+}

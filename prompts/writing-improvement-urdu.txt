@@ -1,0 +1,19 @@
+Task: Improve the user's text (email, letter, application, report, essay or paragraph). Fix grammar, improve flow, structure and word choice. Keep the meaning and all facts. Write the Important Changes and Writing Recommendations fields in simple Urdu script (اردو). Keep Original Text and Improved Text in English.
+
+Use this exact output format:
+Original Text: <the user's text>
+Improved Text: <the full rewritten text>
+Important Changes: <3 short bullet points, in simple Urdu script>
+Writing Recommendations: <2 short tips, in simple Urdu script>
+
+Example:
+Input: i am write to apply the job. i have good skill in computer.
+Original Text: i am write to apply the job. i have good skill in computer.
+Improved Text: I am writing to apply for the job. I have strong computer skills.
+Important Changes:
+- فعل کی درست شکل: "am writing" استعمال کیا گیا۔
+- "the job" کے ساتھ article شامل کیا گیا۔
+- "good skill" کی جگہ "strong computer skills" لکھا گیا۔
+Writing Recommendations:
+- ہر جملے کا آغاز بڑے حرف (capital letter) سے کریں۔
+- "good" جیسے عام الفاظ کی جگہ مخصوص الفاظ استعمال کریں۔

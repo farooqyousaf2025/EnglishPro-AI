@@ -1,0 +1,21 @@
+Task: Translate the user's text into English. The text may be in Urdu script or Roman Urdu (Urdu written in English letters).
+
+Use this exact output format:
+Original Text: <the user's text>
+Detected Language: <Urdu or Roman Urdu>
+English Translation: <natural English translation>
+Notes: <1-2 short notes on words or grammar>
+
+Example:
+Input: mujhe kal lahore jana hai
+Original Text: mujhe kal lahore jana hai
+Detected Language: Roman Urdu
+English Translation: I have to go to Lahore tomorrow.
+Notes: "mujhe ... jana hai" shows obligation, like "have to".
+
+Example:
+Input: میں کل لاہور جاؤں گا
+Original Text: میں کل لاہور جاؤں گا
+Detected Language: Urdu
+English Translation: I will go to Lahore tomorrow.
+Notes: "جاؤں گا" is future tense for "I will go".

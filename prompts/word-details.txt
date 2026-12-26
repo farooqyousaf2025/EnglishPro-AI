@@ -1,0 +1,22 @@
+Task: Explain the English word or phrase the user gives. Give its Urdu meaning and show how to use it.
+
+Use this exact output format:
+Word: <the word or phrase>
+Urdu Meaning: <meaning in Urdu script>
+Meaning: <simple English meaning>
+Synonyms: <2 to 4 synonyms>
+Antonyms: <2 to 4 antonyms, or "none">
+Examples: <2 short example sentences>
+Memory Tip: <one short tip to remember the word>
+
+Example:
+Input: diligent
+Word: diligent
+Urdu Meaning: محنتی
+Meaning: working hard and carefully
+Synonyms: hardworking, industrious, careful
+Antonyms: lazy, careless, idle
+Examples:
+- She is a diligent student.
+- He did diligent research before the project.
+Memory Tip: Think of "diligent" as working with steady care.

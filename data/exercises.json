@@ -1,0 +1,211 @@
+{
+  "version": 1,
+  "description": "Offline English practice bank for EnglishPro AI. One exercise per level is selected each day.",
+  "exercises": [
+    {
+      "id": "b1",
+      "level": "beginner",
+      "type": "mcq",
+      "question": "She ___ to school every day.",
+      "options": ["go", "goes", "going", "gone"],
+      "answer": "goes",
+      "explanation": "In the present simple, he/she/it takes the verb with -s or -es: she goes."
+    },
+    {
+      "id": "b2",
+      "level": "beginner",
+      "type": "mcq",
+      "question": "I ___ a student.",
+      "options": ["am", "is", "are", "be"],
+      "answer": "am",
+      "explanation": "Use \"am\" with I, \"is\" with he/she/it, and \"are\" with you/we/they."
+    },
+    {
+      "id": "b3",
+      "level": "beginner",
+      "type": "correct-error",
+      "question": "Find and correct the mistake: He don't like tea.",
+      "answer": "He doesn't like tea.",
+      "altAnswers": ["He does not like tea."],
+      "explanation": "With he/she/it in the negative present simple, use \"doesn't\" + base verb."
+    },
+    {
+      "id": "b4",
+      "level": "beginner",
+      "type": "fill-blank",
+      "question": "Fill in the blank: There ___ two books on the table.",
+      "answer": "are",
+      "explanation": "Use \"are\" with plural subjects (two books)."
+    },
+    {
+      "id": "b5",
+      "level": "beginner",
+      "type": "mcq",
+      "question": "We ___ watching a movie now.",
+      "options": ["am", "is", "are", "be"],
+      "answer": "are",
+      "explanation": "Present continuous needs a form of \"be\": we are watching."
+    },
+    {
+      "id": "b6",
+      "level": "beginner",
+      "type": "correct-error",
+      "question": "Find and correct the mistake: She have a red car.",
+      "answer": "She has a red car.",
+      "explanation": "With she in the present simple, \"have\" becomes \"has\"."
+    },
+    {
+      "id": "b7",
+      "level": "beginner",
+      "type": "fill-blank",
+      "question": "Fill in the blank with the correct form of \"be\": I ___ very happy yesterday.",
+      "answer": "was",
+      "explanation": "The past tense of \"be\" with I is \"was\"."
+    },
+    {
+      "id": "b8",
+      "level": "beginner",
+      "type": "mcq",
+      "question": "___ is your name?",
+      "options": ["What", "Who", "Where", "When"],
+      "answer": "What",
+      "explanation": "\"What\" asks for information such as a name: What is your name?"
+    },
+    {
+      "id": "i1",
+      "level": "intermediate",
+      "type": "correct-error",
+      "question": "Find and correct the mistake: I am living here since 2010.",
+      "answer": "I have been living here since 2010.",
+      "explanation": "Use the present perfect continuous with \"since\" for an action that started in the past and continues now."
+    },
+    {
+      "id": "i2",
+      "level": "intermediate",
+      "type": "mcq",
+      "question": "He has been working here ___ five years.",
+      "options": ["since", "for", "from", "by"],
+      "answer": "for",
+      "explanation": "Use \"for\" with a duration (five years) and \"since\" with a starting point (2010)."
+    },
+    {
+      "id": "i3",
+      "level": "intermediate",
+      "type": "correct-error",
+      "question": "Find and correct the mistake: She is more taller than her sister.",
+      "answer": "She is taller than her sister.",
+      "altAnswers": ["She is taller than her sister"],
+      "explanation": "Do not use \"more\" with a comparative ending in -er. \"Taller\" already means \"more tall\"."
+    },
+    {
+      "id": "i4",
+      "level": "intermediate",
+      "type": "fill-blank",
+      "question": "Fill in the blank: If I ___ rich, I would travel the world.",
+      "answer": "were",
+      "explanation": "In the second conditional (unreal present), use \"were\" with all subjects."
+    },
+    {
+      "id": "i5",
+      "level": "intermediate",
+      "type": "mcq",
+      "question": "The report ___ by the manager yesterday.",
+      "options": ["wrote", "was written", "is written", "has written"],
+      "answer": "was written",
+      "explanation": "Past simple passive: was/were + past participle (written)."
+    },
+    {
+      "id": "i6",
+      "level": "intermediate",
+      "type": "correct-error",
+      "question": "Find and correct the mistake: He suggested me to apply for the job.",
+      "answer": "He suggested that I apply for the job.",
+      "altAnswers": ["He suggested applying for the job."],
+      "explanation": "\"Suggest\" is not followed by object + infinitive. Use \"suggest that + subject + verb\" or \"suggest + -ing\"."
+    },
+    {
+      "id": "i7",
+      "level": "intermediate",
+      "type": "fill-blank",
+      "question": "Fill in the blank: I look forward to ___ (hear) from you.",
+      "answer": "hearing",
+      "explanation": "In \"look forward to\", \"to\" is a preposition, so it is followed by -ing: hearing."
+    },
+    {
+      "id": "i8",
+      "level": "intermediate",
+      "type": "mcq",
+      "question": "Neither of the answers ___ correct.",
+      "options": ["is", "are", "were", "have"],
+      "answer": "is",
+      "explanation": "\"Neither of\" takes a singular verb in formal English: Neither of the answers is correct."
+    },
+    {
+      "id": "a1",
+      "level": "advanced",
+      "type": "correct-error",
+      "question": "Find and correct the mistake: The findings suggest that the method is superior than the existing approach.",
+      "answer": "The findings suggest that the method is superior to the existing approach.",
+      "explanation": "\"Superior\" is followed by \"to\", not \"than\"."
+    },
+    {
+      "id": "a2",
+      "level": "advanced",
+      "type": "fill-blank",
+      "question": "Fill in the blank: Had she studied harder, she ___ have passed the exam.",
+      "answer": "would",
+      "explanation": "In an inverted third conditional, use \"had + subject + past participle, subject + would have + past participle\"."
+    },
+    {
+      "id": "a3",
+      "level": "advanced",
+      "type": "mcq",
+      "question": "The committee, along with its members, ___ agreed to the proposal.",
+      "options": ["has", "have", "were", "are"],
+      "answer": "has",
+      "explanation": "With \"along with\", the verb agrees with the first subject (The committee, singular): has."
+    },
+    {
+      "id": "a4",
+      "level": "advanced",
+      "type": "correct-error",
+      "question": "Find and correct the mistake: Despite of the heavy rain, the event continued.",
+      "answer": "Despite the heavy rain, the event continued.",
+      "explanation": "\"Despite\" is not followed by \"of\". Use \"despite + noun\" or \"in spite of + noun\"."
+    },
+    {
+      "id": "a5",
+      "level": "advanced",
+      "type": "fill-blank",
+      "question": "Fill in the blank: The results were not only accurate ___ also reproducible.",
+      "answer": "but",
+      "explanation": "\"Not only ... but also\" is the correct paired conjunction."
+    },
+    {
+      "id": "a6",
+      "level": "advanced",
+      "type": "mcq",
+      "question": "It is essential that every participant ___ the guidelines.",
+      "options": ["follow", "follows", "following", "followed"],
+      "answer": "follow",
+      "explanation": "After expressions like \"It is essential that\", formal English uses the base form (subjunctive): follow."
+    },
+    {
+      "id": "a7",
+      "level": "advanced",
+      "type": "correct-error",
+      "question": "Find and correct the mistake: The researcher discussed about the limitations of the study.",
+      "answer": "The researcher discussed the limitations of the study.",
+      "explanation": "\"Discuss\" takes a direct object; do not add \"about\"."
+    },
+    {
+      "id": "a8",
+      "level": "advanced",
+      "type": "mcq",
+      "question": "The increase ___ productivity was significant.",
+      "options": ["in", "on", "of", "at"],
+      "answer": "in",
+      "explanation": "The standard collocation is \"an increase in productivity\"."
+    }
+  ]
+}

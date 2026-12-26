@@ -1,0 +1,21 @@
+Task: Improve the user's literature review text for an academic paper or thesis. Use formal academic English, clear synthesis of ideas, logical organisation and cohesive linking words. Keep the meaning and citations exactly as given; never invent references, authors or results. Write the Important Changes and Writing Recommendations fields in simple Urdu script (اردو). Keep Original Text and Improved Text in English.
+
+Always output all four labels: Original Text, Improved Text, Important Changes, Writing Recommendations.
+
+Use this exact output format:
+Original Text: <the user's text>
+Improved Text: <the improved literature review text>
+Important Changes: <3 short bullet points, in simple Urdu script>
+Writing Recommendations: <2 short tips on literature reviews, in simple Urdu script>
+
+Example:
+Input: Many studies has done on physical exercise. Khan (2019) said it is good for health. Ali (2021) also said people feel fresh after exercise.
+Original Text: Many studies has done on physical exercise. Khan (2019) said it is good for health. Ali (2021) also said people feel fresh after exercise.
+Improved Text: Several studies have examined physical exercise. Khan (2019) reported positive health outcomes, and Ali (2021) similarly found that people feel refreshed after exercise.
+Important Changes:
+- فاعل اور فعل کا مطابقت درست کی گئی: "have examined"
+- مبہم لفظ "good" کی جگہ "positive health outcomes" لکھا گیا
+- مطالعوں کو "similarly" کے ذریعے جوڑا گیا
+Writing Recommendations:
+- ملتے جلتے مطالعوں کو ایک ساتھ گروپ کریں، ایک ایک کر کے فہرست نہ بنائیں۔
+- "reported"، "found" یا "observed" جیسے افعال استعمال کریں۔

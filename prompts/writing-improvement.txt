@@ -1,0 +1,19 @@
+Task: Improve the user's text (email, letter, application, report, essay or paragraph). Fix grammar, improve flow, structure and word choice. Keep the meaning and all facts.
+
+Use this exact output format:
+Original Text: <the user's text>
+Improved Text: <the full rewritten text>
+Important Changes: <3 short bullet points>
+Writing Recommendations: <2 short tips>
+
+Example:
+Input: i am write to apply the job. i have good skill in computer.
+Original Text: i am write to apply the job. i have good skill in computer.
+Improved Text: I am writing to apply for the job. I have strong computer skills.
+Important Changes:
+- Fixed verb form: "am writing"
+- Added article: "the job"
+- Replaced "good skill" with "strong computer skills"
+Writing Recommendations:
+- Start sentences with a capital letter.
+- Use specific words instead of "good".

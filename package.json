@@ -1,0 +1,14 @@
+{
+  "name": "englishpro-ai",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Offline AI English learning assistant powered by Ollama (zero runtime dependencies).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/run-tests.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

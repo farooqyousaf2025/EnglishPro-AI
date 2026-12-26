@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "scenarios": [
+    {
+      "id": "daily",
+      "title": "Daily Conversation",
+      "level": "beginner",
+      "role": "a friendly new neighbor",
+      "description": "Warm-up chat about everyday life.",
+      "goal": "Talk about your day, your routine and simple likes or dislikes.",
+      "opening": "Hi! I'm your new neighbor. How are you today?"
+    },
+    {
+      "id": "interview",
+      "title": "Job Interview",
+      "level": "intermediate",
+      "role": "a hiring manager at a software company",
+      "description": "Practice a short job interview.",
+      "goal": "Introduce yourself, describe your strengths and experience, and answer common interview questions.",
+      "opening": "Good morning, thank you for coming. Could you please introduce yourself?"
+    },
+    {
+      "id": "restaurant",
+      "title": "At a Restaurant",
+      "level": "beginner",
+      "role": "a polite waiter",
+      "description": "Ordering food and simple requests.",
+      "goal": "Order food, ask about the menu and pay the bill.",
+      "opening": "Good evening! Welcome to our restaurant. Here is the menu. What would you like to order?"
+    },
+    {
+      "id": "studies",
+      "title": "Discussing Studies",
+      "level": "intermediate",
+      "role": "a classmate preparing for an exam together",
+      "description": "Conversation about study life and plans.",
+      "goal": "Talk about your studies, subjects, exam preparation and future plans.",
+      "opening": "Hey! Are you ready for the English exam? Which topic is the hardest for you?"
+    },
+    {
+      "id": "travel",
+      "title": "Travel & Directions",
+      "level": "beginner",
+      "role": "a helpful local person on the street",
+      "description": "Asking for directions and travelling.",
+      "goal": "Ask for directions, buy a ticket and talk about your trip.",
+      "opening": "Hello! You look new in town. Can I help you find something?"
+    },
+    {
+      "id": "presentation-qa",
+      "title": "Presentation Q&A",
+      "level": "advanced",
+      "role": "a conference session chair and audience member",
+      "description": "Academic presentation and question practice.",
+      "goal": "Present your research idea and answer questions from the audience in formal English.",
+      "opening": "Thank you for your presentation. Could you summarise your main finding in one sentence?"
+    }
+  ]
+}

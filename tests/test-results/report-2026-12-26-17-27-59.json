@@ -1,0 +1,1699 @@
+{
+  "generatedAt": "2026-12-26T17:27:59.100Z",
+  "app": "EnglishPro AI",
+  "node": "v26.15.1",
+  "platform": "win32 10.0.19045",
+  "host": {
+    "cpus": "Intel(R) Core(TM) i7-4790 CPU @ 3.60GHz",
+    "cores": 8,
+    "totalMemMB": 14276
+  },
+  "mockOnly": false,
+  "realModelTestsRan": true,
+  "counts": {
+    "PASS": 221,
+    "INFO": 10
+  },
+  "memory": {
+    "before": {
+      "totalMB": 14276,
+      "freeMB": 7464,
+      "appRssMB": 61
+    },
+    "ollamaProcess": "ollama|60.1",
+    "installedModels": [
+      "englishpro-ai-1.5b:latest",
+      "qwen2.5:1.5b",
+      "englishpro-ai:latest",
+      "qwen2.5:0.5b"
+    ],
+    "after": {
+      "totalMB": 14276,
+      "freeMB": 7462,
+      "appRssMB": 60
+    },
+    "ollamaProcessAfter": "ollama|60.3",
+    "ollamaLoadedModels": [
+      {
+        "name": "englishpro-ai-1.5b:latest",
+        "model": "englishpro-ai-1.5b:latest",
+        "size": 1112318934,
+        "digest": "e782505dc6de9ff3305e642d3724f329c198ad389a03c50ba3f602e18b159a54",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen2",
+          "families": [
+            "qwen2"
+          ],
+          "parameter_size": "1.5B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-12-26T22:37:58.7152037+05:00",
+        "size_vram": 0,
+        "context_length": 2048,
+        "runner": "llamacpp"
+      },
+      {
+        "name": "englishpro-ai:latest",
+        "model": "englishpro-ai:latest",
+        "size": 445172939,
+        "digest": "63c89b1770da784eac786805eac272e77e92a64f8e1226190a032f9feeb4387a",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen2",
+          "families": [
+            "qwen2"
+          ],
+          "parameter_size": "494.03M",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-12-26T22:37:28.0397666+05:00",
+        "size_vram": 0,
+        "context_length": 1024,
+        "runner": "llamacpp"
+      }
+    ],
+    "realTestWallSec": 152
+  },
+  "results": [
+    {
+      "group": "static",
+      "name": "Node syntax check (all JS files)",
+      "status": "PASS",
+      "detail": "14 files checked",
+      "ts": "2026-12-26T17:25:26.218Z"
+    },
+    {
+      "group": "static",
+      "name": "valid JSON: config/app.config.json",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.219Z"
+    },
+    {
+      "group": "static",
+      "name": "valid JSON: data/exercises.json",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.220Z"
+    },
+    {
+      "group": "static",
+      "name": "valid JSON: data/scenarios.json",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.221Z"
+    },
+    {
+      "group": "static",
+      "name": "valid JSON: data/vocab-bank.json",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.221Z"
+    },
+    {
+      "group": "static",
+      "name": "valid JSON: package.json",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.222Z"
+    },
+    {
+      "group": "static",
+      "name": "config: appName is EnglishPro AI",
+      "status": "PASS",
+      "detail": "EnglishPro AI",
+      "ts": "2026-12-26T17:25:26.222Z"
+    },
+    {
+      "group": "static",
+      "name": "config: fast model is englishpro-ai",
+      "status": "PASS",
+      "detail": "englishpro-ai",
+      "ts": "2026-12-26T17:25:26.222Z"
+    },
+    {
+      "group": "static",
+      "name": "config: num_ctx is 1024",
+      "status": "PASS",
+      "detail": "1024",
+      "ts": "2026-12-26T17:25:26.222Z"
+    },
+    {
+      "group": "static",
+      "name": "config: host is 127.0.0.1",
+      "status": "PASS",
+      "detail": "127.0.0.1",
+      "ts": "2026-12-26T17:25:26.222Z"
+    },
+    {
+      "group": "static",
+      "name": "config: ollama url is local",
+      "status": "PASS",
+      "detail": "http://127.0.0.1:11434",
+      "ts": "2026-12-26T17:25:26.222Z"
+    },
+    {
+      "group": "static",
+      "name": "config: fast profile (englishpro-ai / qwen2.5:0.5b / 1024)",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.222Z"
+    },
+    {
+      "group": "static",
+      "name": "config: optional quality profile (englishpro-ai-1.5b / qwen2.5:1.5b / 2048)",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.222Z"
+    },
+    {
+      "group": "static",
+      "name": "prompts: all prompt files exist and are non-empty",
+      "status": "PASS",
+      "detail": "22 prompt files",
+      "ts": "2026-12-26T17:25:26.226Z"
+    },
+    {
+      "group": "static",
+      "name": "prompts: system prompt forbids invented facts",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.227Z"
+    },
+    {
+      "group": "static",
+      "name": "prompts: academic task prompts exist",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.227Z"
+    },
+    {
+      "group": "static",
+      "name": "prompts: academic task \"proofread\" file exists",
+      "status": "PASS",
+      "detail": "academic-writing.txt",
+      "ts": "2026-12-26T17:25:26.227Z"
+    },
+    {
+      "group": "static",
+      "name": "prompts: academic task \"proofread\" Urdu file exists",
+      "status": "PASS",
+      "detail": "academic-writing-urdu.txt",
+      "ts": "2026-12-26T17:25:26.227Z"
+    },
+    {
+      "group": "static",
+      "name": "prompts: academic task \"literature\" file exists",
+      "status": "PASS",
+      "detail": "academic-literature-review.txt",
+      "ts": "2026-12-26T17:25:26.227Z"
+    },
+    {
+      "group": "static",
+      "name": "prompts: academic task \"literature\" Urdu file exists",
+      "status": "PASS",
+      "detail": "academic-literature-review-urdu.txt",
+      "ts": "2026-12-26T17:25:26.227Z"
+    },
+    {
+      "group": "static",
+      "name": "prompts: academic task \"proposal\" file exists",
+      "status": "PASS",
+      "detail": "academic-research-proposal.txt",
+      "ts": "2026-12-26T17:25:26.227Z"
+    },
+    {
+      "group": "static",
+      "name": "prompts: academic task \"proposal\" Urdu file exists",
+      "status": "PASS",
+      "detail": "academic-research-proposal-urdu.txt",
+      "ts": "2026-12-26T17:25:26.228Z"
+    },
+    {
+      "group": "static",
+      "name": "prompts: academic task \"presentation\" file exists",
+      "status": "PASS",
+      "detail": "academic-presentation.txt",
+      "ts": "2026-12-26T17:25:26.228Z"
+    },
+    {
+      "group": "static",
+      "name": "prompts: academic task \"presentation\" Urdu file exists",
+      "status": "PASS",
+      "detail": "academic-presentation-urdu.txt",
+      "ts": "2026-12-26T17:25:26.228Z"
+    },
+    {
+      "group": "static",
+      "name": "prompts: Urdu explanation variant exists for \"grammar\"",
+      "status": "PASS",
+      "detail": "grammar-correction-urdu.txt",
+      "ts": "2026-12-26T17:25:26.228Z"
+    },
+    {
+      "group": "static",
+      "name": "prompts: Urdu explanation variant exists for \"sentence\"",
+      "status": "PASS",
+      "detail": "sentence-improvement-urdu.txt",
+      "ts": "2026-12-26T17:25:26.228Z"
+    },
+    {
+      "group": "static",
+      "name": "prompts: Urdu explanation variant exists for \"writing\"",
+      "status": "PASS",
+      "detail": "writing-improvement-urdu.txt",
+      "ts": "2026-12-26T17:25:26.228Z"
+    },
+    {
+      "group": "static",
+      "name": "prompts: Urdu explanation variant exists for \"lesson\"",
+      "status": "PASS",
+      "detail": "grammar-lesson-urdu.txt",
+      "ts": "2026-12-26T17:25:26.228Z"
+    },
+    {
+      "group": "static",
+      "name": "Modelfile: FROM qwen2.5:0.5b",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.229Z"
+    },
+    {
+      "group": "static",
+      "name": "Modelfile: num_ctx 1024",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.229Z"
+    },
+    {
+      "group": "static",
+      "name": "Modelfile: has SYSTEM prompt",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.229Z"
+    },
+    {
+      "group": "static",
+      "name": "exercises: at least 20 exercises",
+      "status": "PASS",
+      "detail": "24",
+      "ts": "2026-12-26T17:25:26.230Z"
+    },
+    {
+      "group": "static",
+      "name": "exercises: has beginner/intermediate/advanced",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.230Z"
+    },
+    {
+      "group": "static",
+      "name": "exercises: ids are unique",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.230Z"
+    },
+    {
+      "group": "static",
+      "name": "exercises: every exercise has question, answer, explanation",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.230Z"
+    },
+    {
+      "group": "static",
+      "name": "exercises: mcq answers exist in options",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.230Z"
+    },
+    {
+      "group": "static",
+      "name": "vocab bank: at least 30 words",
+      "status": "PASS",
+      "detail": "32",
+      "ts": "2026-12-26T17:25:26.230Z"
+    },
+    {
+      "group": "static",
+      "name": "vocab bank: unique words",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.230Z"
+    },
+    {
+      "group": "static",
+      "name": "vocab bank: every word has meaning, Urdu meaning, Urdu script, synonyms, antonyms, example",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.231Z"
+    },
+    {
+      "group": "static",
+      "name": "scenarios: at least 5 scenarios",
+      "status": "PASS",
+      "detail": "6",
+      "ts": "2026-12-26T17:25:26.231Z"
+    },
+    {
+      "group": "static",
+      "name": "scenarios: unique ids",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.231Z"
+    },
+    {
+      "group": "static",
+      "name": "scenarios: every scenario has title, level, role, goal, opening",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.231Z"
+    },
+    {
+      "group": "static",
+      "name": "AGENTS.md: renamed to EnglishPro AI / englishpro-ai",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.231Z"
+    },
+    {
+      "group": "static",
+      "name": "AGENTS.md: backup exists in backups/",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.232Z"
+    },
+    {
+      "group": "unit",
+      "name": "buildMessages: grammar includes task and input",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.232Z"
+    },
+    {
+      "group": "unit",
+      "name": "buildMessages: Urdu explanation flag adds Urdu instruction",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.233Z"
+    },
+    {
+      "group": "unit",
+      "name": "buildMessages: explainInUrdu selects the Urdu prompt variant",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.233Z"
+    },
+    {
+      "group": "unit",
+      "name": "buildMessages: explainInUrdu selects Urdu academic / sentence / writing / lesson prompts",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.234Z"
+    },
+    {
+      "group": "unit",
+      "name": "hasUrduScript: detects Urdu script but not Roman Urdu / English",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.234Z"
+    },
+    {
+      "group": "unit",
+      "name": "needsQualityModel: true for Urdu explanation and Urdu script input, false for plain English",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.234Z"
+    },
+    {
+      "group": "unit",
+      "name": "buildMessages: explainInUrdu ignored for translate",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.234Z"
+    },
+    {
+      "group": "unit",
+      "name": "buildMessages: translate to-english prompt",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.234Z"
+    },
+    {
+      "group": "unit",
+      "name": "buildMessages: translate to-urdu prompt",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.235Z"
+    },
+    {
+      "group": "unit",
+      "name": "buildMessages: academic default is proofreading prompt",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.235Z"
+    },
+    {
+      "group": "unit",
+      "name": "buildMessages: academic task \"proofread\" uses academic-writing.txt",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.236Z"
+    },
+    {
+      "group": "unit",
+      "name": "buildMessages: academic task \"literature\" uses academic-literature-review.txt",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.236Z"
+    },
+    {
+      "group": "unit",
+      "name": "buildMessages: academic task \"proposal\" uses academic-research-proposal.txt",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.236Z"
+    },
+    {
+      "group": "unit",
+      "name": "buildMessages: academic task \"presentation\" uses academic-presentation.txt",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.237Z"
+    },
+    {
+      "group": "unit",
+      "name": "buildMessages: unknown academic task falls back to proofread",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.237Z"
+    },
+    {
+      "group": "unit",
+      "name": "buildMessages: word explorer prompt",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.237Z"
+    },
+    {
+      "group": "unit",
+      "name": "buildMessages: unknown feature throws",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.237Z"
+    },
+    {
+      "group": "unit",
+      "name": "practice.dailySet: returns 3 exercises",
+      "status": "PASS",
+      "detail": "b5,i8,a3",
+      "ts": "2026-12-26T17:25:26.238Z"
+    },
+    {
+      "group": "unit",
+      "name": "practice.dailySet: deterministic for same date",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.238Z"
+    },
+    {
+      "group": "unit",
+      "name": "practice.dailySet: one per level",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.238Z"
+    },
+    {
+      "group": "unit",
+      "name": "practice.dailySet: changes across dates",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.238Z"
+    },
+    {
+      "group": "unit",
+      "name": "practice.dailySet: hides answers",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.238Z"
+    },
+    {
+      "group": "unit",
+      "name": "practice.checkAnswer: accepts case/punctuation-insensitive answer",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.238Z"
+    },
+    {
+      "group": "unit",
+      "name": "practice.checkAnswer: accepts alternative answer",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.238Z"
+    },
+    {
+      "group": "unit",
+      "name": "practice.checkAnswer: rejects wrong answer",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.238Z"
+    },
+    {
+      "group": "unit",
+      "name": "practice.checkAnswer: unknown exercise returns null",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.238Z"
+    },
+    {
+      "group": "unit",
+      "name": "vocab.dailyWord: deterministic for date",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.239Z"
+    },
+    {
+      "group": "unit",
+      "name": "vocab.dailyWord: includes Urdu meaning in script",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.239Z"
+    },
+    {
+      "group": "unit",
+      "name": "vocab.dailyWord: rotates across dates",
+      "status": "PASS",
+      "detail": "10 distinct words in 10 days",
+      "ts": "2026-12-26T17:25:26.239Z"
+    },
+    {
+      "group": "unit",
+      "name": "coach: scenario lookup works",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.240Z"
+    },
+    {
+      "group": "unit",
+      "name": "coach.buildCoachMessages: system has role + scenario + rule",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.240Z"
+    },
+    {
+      "group": "unit",
+      "name": "coach.buildCoachMessages: history trimmed to last 8 + new user message",
+      "status": "PASS",
+      "detail": "messages=10",
+      "ts": "2026-12-26T17:25:26.240Z"
+    },
+    {
+      "group": "unit",
+      "name": "coach.buildCoachMessages: first trimmed history message is msg-4",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.240Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "GET /api/health: ok with mock Ollama",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.304Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "GET /api/health: lists profiles with install status",
+      "status": "PASS",
+      "detail": "fast:true,quality:true",
+      "ts": "2026-12-26T17:25:26.304Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "GET /: serves frontend with new name",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.308Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "GET /styles.css: serves css",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.311Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "static: path traversal is blocked",
+      "status": "PASS",
+      "detail": "status 403",
+      "ts": "2026-12-26T17:25:26.312Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "GET /api/features: 8 features including word explorer",
+      "status": "PASS",
+      "detail": "grammar,sentence,writing,academic,translate,vocabulary,word,lesson",
+      "ts": "2026-12-26T17:25:26.314Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "GET /api/features: academic exposes 4 tasks",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.314Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/chat [grammar]: returns formatted result",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.328Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/chat [grammar]: Urdu explanation auto-routes fast → quality (1.5B, num_ctx 2048)",
+      "status": "PASS",
+      "detail": "{\"model\":\"englishpro-ai-1.5b\",\"opts\":{\"num_ctx\":2048,\"temperature\":0.3,\"top_p\":0.9,\"num_predict\":384}}",
+      "ts": "2026-12-26T17:25:26.328Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "mock: grammar explainInUrdu adds Urdu script instruction",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.328Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "mock: grammar explainInUrdu uses the Urdu prompt variant",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.328Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "mock: grammar explainInUrdu records autoRoutedFrom=fast in meta and history",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.328Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/chat [grammar]: returns timing metadata",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.328Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/chat [sentence]: returns formatted result",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.340Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/chat [sentence]: fast profile → englishpro-ai, num_ctx 1024, output cap",
+      "status": "PASS",
+      "detail": "{\"model\":\"englishpro-ai\",\"opts\":{\"num_ctx\":1024,\"temperature\":0.3,\"top_p\":0.9,\"num_predict\":300}}",
+      "ts": "2026-12-26T17:25:26.340Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/chat [sentence]: returns timing metadata",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.340Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/chat [writing]: returns formatted result",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.347Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/chat [writing]: fast profile → englishpro-ai, num_ctx 1024, output cap",
+      "status": "PASS",
+      "detail": "{\"model\":\"englishpro-ai\",\"opts\":{\"num_ctx\":1024,\"temperature\":0.3,\"top_p\":0.9,\"num_predict\":384}}",
+      "ts": "2026-12-26T17:25:26.347Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/chat [writing]: returns timing metadata",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.347Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/chat [academic]: returns formatted result",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.355Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/chat [academic]: fast profile → englishpro-ai, num_ctx 1024, output cap",
+      "status": "PASS",
+      "detail": "{\"model\":\"englishpro-ai\",\"opts\":{\"num_ctx\":1024,\"temperature\":0.3,\"top_p\":0.9,\"num_predict\":384}}",
+      "ts": "2026-12-26T17:25:26.355Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/chat [academic]: returns timing metadata",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.355Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/chat [translate]: returns formatted result",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.362Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/chat [translate]: fast profile → englishpro-ai, num_ctx 1024, output cap",
+      "status": "PASS",
+      "detail": "{\"model\":\"englishpro-ai\",\"opts\":{\"num_ctx\":1024,\"temperature\":0.3,\"top_p\":0.9,\"num_predict\":320}}",
+      "ts": "2026-12-26T17:25:26.362Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "mock: translate direction=to-english selects Urdu→English prompt",
+      "status": "PASS",
+      "detail": "translate-to-english",
+      "ts": "2026-12-26T17:25:26.362Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/chat [translate]: returns timing metadata",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.362Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/chat [vocabulary]: returns formatted result",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.367Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/chat [vocabulary]: fast profile → englishpro-ai, num_ctx 1024, output cap",
+      "status": "PASS",
+      "detail": "{\"model\":\"englishpro-ai\",\"opts\":{\"num_ctx\":1024,\"temperature\":0.3,\"top_p\":0.9,\"num_predict\":320}}",
+      "ts": "2026-12-26T17:25:26.367Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/chat [vocabulary]: returns timing metadata",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.367Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/chat [word]: returns formatted result",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.374Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/chat [word]: fast profile → englishpro-ai, num_ctx 1024, output cap",
+      "status": "PASS",
+      "detail": "{\"model\":\"englishpro-ai\",\"opts\":{\"num_ctx\":1024,\"temperature\":0.3,\"top_p\":0.9,\"num_predict\":320}}",
+      "ts": "2026-12-26T17:25:26.374Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "mock: word explorer uses word-details prompt",
+      "status": "PASS",
+      "detail": "word",
+      "ts": "2026-12-26T17:25:26.374Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/chat [word]: returns timing metadata",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.374Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/chat [lesson]: returns formatted result",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.380Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/chat [lesson]: fast profile → englishpro-ai, num_ctx 1024, output cap",
+      "status": "PASS",
+      "detail": "{\"model\":\"englishpro-ai\",\"opts\":{\"num_ctx\":1024,\"temperature\":0.3,\"top_p\":0.9,\"num_predict\":320}}",
+      "ts": "2026-12-26T17:25:26.380Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/chat [lesson]: returns timing metadata",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.380Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "academic task \"literature\": selects right prompt + returns labels",
+      "status": "PASS",
+      "detail": "academic-literature",
+      "ts": "2026-12-26T17:25:26.385Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "academic task \"proposal\": selects right prompt + returns labels",
+      "status": "PASS",
+      "detail": "academic-proposal",
+      "ts": "2026-12-26T17:25:26.391Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "academic task \"presentation\": selects right prompt + returns labels",
+      "status": "PASS",
+      "detail": "academic-presentation",
+      "ts": "2026-12-26T17:25:26.397Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "academic default task uses proofreading prompt",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.403Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "quality profile → englishpro-ai-1.5b, num_ctx 2048, 1.5x output cap",
+      "status": "PASS",
+      "detail": "{\"num_ctx\":2048,\"temperature\":0.3,\"top_p\":0.9,\"num_predict\":384}",
+      "ts": "2026-12-26T17:25:26.408Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/chat: profile model not installed → 409 MODEL_NOT_INSTALLED",
+      "status": "PASS",
+      "detail": "Model \"englishpro-ai-1.5b\" (Quality (1.5B)) is not installed yet. Run scripts/setup-ollama.ps1 (add -Quality for the 1.5B profile).",
+      "ts": "2026-12-26T17:25:26.410Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "health: quality profile reported not installed",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.411Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "Urdu explanation falls back to fast when quality model is not installed",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.416Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "translate (Urdu script): auto-routes fast → quality when installed",
+      "status": "PASS",
+      "detail": "{\"model\":\"englishpro-ai-1.5b\",\"meta\":{\"model\":\"englishpro-ai-1.5b\",\"durationMs\":1250,\"loadDurationMs\":50,\"promptEvalCount\":123,\"evalCount\":45,\"tokensPerSec\":45,\"doneReason\":\"stop\",\"profile\":\"quality\",\"numCtx\":2048,\"autoRoutedFrom\":\"fast\"}}",
+      "ts": "2026-12-26T17:25:26.422Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "translate to-urdu: Urdu prompt + labels",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.429Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "translate: default direction is Urdu→English",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.436Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/chat: empty text → 400 EMPTY_TEXT",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.437Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/chat: unknown feature → 400 BAD_FEATURE",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.438Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/chat: too long text → 400 TEXT_TOO_LONG",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.439Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/chat: word explorer enforces 120 char limit",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.440Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "GET /api/unknown → 404",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.440Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "GET /api/history: stores all 17 chats",
+      "status": "PASS",
+      "detail": "items=17",
+      "ts": "2026-12-26T17:25:26.442Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "storage: corrections.jsonl has 17 JSONL entries",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.443Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "history: newest first with input/output/profile metadata",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.443Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "history: records profile + model for quality request",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.443Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "GET /api/vocabulary/daily: returns word with Urdu meaning",
+      "status": "PASS",
+      "detail": "significant",
+      "ts": "2026-12-26T17:25:26.444Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "GET /api/vocabulary/daily: deterministic for same date",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.445Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "GET /api/vocabulary/quiz: empty quiz message when no saved words",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.446Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/vocabulary: adds word",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.449Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/vocabulary: duplicate word is ignored",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.451Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/vocabulary: adds second word",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.454Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/vocabulary: empty word → 400",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.455Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "GET /api/vocabulary/quiz: 2 questions for 2 saved words",
+      "status": "PASS",
+      "detail": "questions=2",
+      "ts": "2026-12-26T17:25:26.457Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "quiz: every question has 4 unique options incl. correct meaning",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.457Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "quiz: includes correct meaning as an option",
+      "status": "PASS",
+      "detail": "to succeed in doing or getting something after effort | very careful | to make or become better | very pleased",
+      "ts": "2026-12-26T17:25:26.457Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/vocabulary/quiz/check: correct answer",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.459Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/vocabulary/quiz/check: wrong answer reveals correct",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.460Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/vocabulary/quiz/check: empty selection → 400",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.461Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/vocabulary/quiz/check: unknown word → 404",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.463Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "DELETE /api/vocabulary/:id: removes one word",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.467Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "storage: vocabulary.json persisted",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.467Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "GET /api/vocabulary/quiz: 1 question after deleting a word",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.469Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "GET /api/coach/scenarios: returns scenarios",
+      "status": "PASS",
+      "detail": "6 scenarios",
+      "ts": "2026-12-26T17:25:26.470Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "coach scenarios: contain title, level, role, opening",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.470Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/coach/start: creates session with opening message",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.473Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/coach/start: unknown scenario → 404",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.474Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/coach/reply: returns coach reply and updates session",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.483Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "coach reply: mock received coach task with scenario + num_ctx 1024 + 180 output cap",
+      "status": "PASS",
+      "detail": "coach",
+      "ts": "2026-12-26T17:25:26.483Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "coach reply: mock response includes Tip line",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.483Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/coach/reply: empty message → 400",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.484Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/coach/reply: too long message → 400",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.485Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/coach/reply: unknown session → 404",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.488Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "coach reply (quality profile): uses englishpro-ai-1.5b + num_ctx 2048",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.498Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "GET /api/coach/sessions/:id: returns saved session",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.500Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "storage: coach-sessions.json persisted 2 sessions",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.500Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "DELETE /api/coach/sessions/:id: removes session",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.503Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "GET deleted coach session → 404",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.504Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "GET /api/practice/daily: returns 3 exercises",
+      "status": "PASS",
+      "detail": "b5,i8,a3",
+      "ts": "2026-12-26T17:25:26.505Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/practice/check: correct answer recorded",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.508Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/practice/check: wrong answer recorded with explanation",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.510Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/practice/check: unknown exercise → 404",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.511Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/practice/check: empty answer → 400",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.512Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "GET /api/progress: tracks practice + feature usage incl. coach and word",
+      "status": "PASS",
+      "detail": "{\"grammar\":3,\"sentence\":1,\"writing\":1,\"academic\":5,\"translate\":4,\"vocabulary\":1,\"word\":1,\"lesson\":1,\"coach\":2}",
+      "ts": "2026-12-26T17:25:26.513Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/chat: Ollama error → 502 with friendly message",
+      "status": "PASS",
+      "detail": "mock failure",
+      "ts": "2026-12-26T17:25:26.516Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "GET /api/health: reports Ollama offline",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.623Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/chat: Ollama offline → 503 OLLAMA_UNREACHABLE",
+      "status": "PASS",
+      "detail": "Cannot reach Ollama at http://127.0.0.1:51900. Start Ollama (or run scripts/setup-ollama.ps1).",
+      "ts": "2026-12-26T17:25:26.625Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "POST /api/coach/reply: Ollama offline → 503",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.631Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "offline: practice still works without Ollama",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.632Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "offline: word of the day works without Ollama",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.632Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "offline: vocabulary quiz works without Ollama",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.634Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "offline: coach scenarios list still loads",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.634Z"
+    },
+    {
+      "group": "mock-api",
+      "name": "offline: history still readable",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:25:26.636Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "Ollama reachable",
+      "status": "PASS",
+      "detail": "http://127.0.0.1:11434",
+      "ts": "2026-12-26T17:25:27.064Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "model englishpro-ai installed",
+      "status": "PASS",
+      "detail": "englishpro-ai-1.5b:latest, qwen2.5:1.5b, englishpro-ai:latest, qwen2.5:0.5b",
+      "ts": "2026-12-26T17:25:27.064Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "optional quality model englishpro-ai-1.5b",
+      "status": "PASS",
+      "detail": "installed",
+      "ts": "2026-12-26T17:25:27.064Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "grammar (fast): all 5 format labels present",
+      "status": "PASS",
+      "detail": "20/20",
+      "ts": "2026-12-26T17:26:16.570Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "grammar (fast): corrected sentence non-empty for all cases",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:26:16.570Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "grammar accuracy (fast, corrected sentence matches expected)",
+      "status": "INFO",
+      "detail": "16/20 (80%) | avg 2.4 s | 30.7 tok/s | truncations: 0",
+      "ts": "2026-12-26T17:26:16.570Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "sentence: all labels present (Original Sentence, Corrected Sentence, Explanation, Improved Version, Grammar Lesson)",
+      "status": "PASS",
+      "detail": "wall 2.3 s",
+      "ts": "2026-12-26T17:26:18.826Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "sentence-restructure: all labels present (Original Sentence, Corrected Sentence, Explanation, Improved Version, Grammar Lesson)",
+      "status": "PASS",
+      "detail": "wall 3.4 s",
+      "ts": "2026-12-26T17:26:22.192Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "writing-email: all labels present (Original Text, Improved Text, Important Changes, Writing Recommendations)",
+      "status": "PASS",
+      "detail": "wall 12.3 s",
+      "ts": "2026-12-26T17:26:34.499Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "writing-paragraph: all labels present (Original Text, Improved Text, Important Changes, Writing Recommendations)",
+      "status": "PASS",
+      "detail": "wall 12.4 s",
+      "ts": "2026-12-26T17:26:46.889Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "academic-proofread: all labels present (Original Text, Improved Text, Important Changes, Writing Recommendations)",
+      "status": "PASS",
+      "detail": "wall 3.6 s",
+      "ts": "2026-12-26T17:26:50.490Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "academic-literature: all labels present (Original Text, Improved Text, Important Changes, Writing Recommendations)",
+      "status": "PASS",
+      "detail": "wall 3.6 s",
+      "ts": "2026-12-26T17:26:54.122Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "academic-proposal: all labels present (Original Text, Improved Text, Important Changes, Writing Recommendations)",
+      "status": "PASS",
+      "detail": "wall 4.4 s",
+      "ts": "2026-12-26T17:26:58.519Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "academic-presentation: all labels present (Original Text, Improved Text, Important Changes, Writing Recommendations)",
+      "status": "PASS",
+      "detail": "wall 2.9 s",
+      "ts": "2026-12-26T17:27:01.454Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "vocabulary: all labels present (Original Sentence, Improved Sentence, Vocabulary Upgrades, Practice Words)",
+      "status": "PASS",
+      "detail": "wall 2.3 s",
+      "ts": "2026-12-26T17:27:03.758Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "word-explorer: all labels present (Word, Urdu Meaning, Meaning, Synonyms, Antonyms, Examples, Memory Tip)",
+      "status": "PASS",
+      "detail": "wall 2.5 s",
+      "ts": "2026-12-26T17:27:06.222Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "word-explorer: Urdu Meaning is in Urdu script",
+      "status": "PASS",
+      "detail": "کمکی",
+      "ts": "2026-12-26T17:27:06.222Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "lesson: all labels present (Topic, Explanation, Examples, Common Mistake, Practice Tip)",
+      "status": "PASS",
+      "detail": "wall 2.9 s",
+      "ts": "2026-12-26T17:27:09.093Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "translate (Roman Urdu → English): labels present",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:27:10.733Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "translate (Roman Urdu → English): meaning preserved (\"school\", \"tomorrow\"/\"go\")",
+      "status": "PASS",
+      "detail": "I have to go to the school tomorrow.",
+      "ts": "2026-12-26T17:27:10.733Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "translate (Urdu script → English): labels present",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:27:14.793Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "translate (Urdu script → English): meaning preserved (\"school\", \"tomorrow\"/\"go\")",
+      "status": "PASS",
+      "detail": "I have to go to school tomorrow.",
+      "ts": "2026-12-26T17:27:14.793Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "translate (Urdu script → English): auto-routed to quality profile",
+      "status": "PASS",
+      "detail": "{\"profile\":\"quality\",\"autoRoutedFrom\":\"fast\",\"model\":\"englishpro-ai-1.5b\"}",
+      "ts": "2026-12-26T17:27:14.793Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "translate (English → Urdu): labels present",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:27:17.024Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "translate (English → Urdu): Urdu script output",
+      "status": "PASS",
+      "detail": "میں کل لاہور جاءے گا۔",
+      "ts": "2026-12-26T17:27:17.024Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "Urdu explanation: labels present",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:27:26.289Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "Urdu explanation: Explanation/Grammar Lesson in Urdu script",
+      "status": "PASS",
+      "detail": "Present continuous tense میں \"he\" کے ساتھ فعل میں -s یا -es لگتا ہے، اس لیے \"go\" کی جگہ \"goes\" آئے گا۔",
+      "ts": "2026-12-26T17:27:26.290Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "Urdu explanation: auto-routed to quality profile",
+      "status": "PASS",
+      "detail": "{\"profile\":\"quality\",\"autoRoutedFrom\":\"fast\",\"model\":\"englishpro-ai-1.5b\"}",
+      "ts": "2026-12-26T17:27:26.290Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "coach (real): session starts with opening line",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:27:26.293Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "coach (real): turn 1 returns a role-play reply",
+      "status": "PASS",
+      "detail": "Great! That's great to hear. What brings you here today?",
+      "ts": "2026-12-26T17:27:26.866Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "coach (real): session has 3 messages after turn 1",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:27:26.866Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "coach (real): turn 2 keeps conversation going (5 messages)",
+      "status": "PASS",
+      "detail": "That sounds interesting. Can you tell me more about your previous projects or experiences that might help us understand ",
+      "ts": "2026-12-26T17:27:28.045Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "coach (real): session persisted and reloadable",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:27:28.047Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "quality profile spot checks",
+      "status": "INFO",
+      "detail": "englishpro-ai-1.5b installed; running 4 spot checks",
+      "ts": "2026-12-26T17:27:28.047Z"
+    },
+    {
+      "group": "real-ollama-quality",
+      "name": "grammar (quality): all 5 format labels present",
+      "status": "PASS",
+      "detail": "3/3",
+      "ts": "2026-12-26T17:27:53.926Z"
+    },
+    {
+      "group": "real-ollama-quality",
+      "name": "grammar (quality): corrected sentence non-empty for all cases",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:27:53.926Z"
+    },
+    {
+      "group": "real-ollama-quality",
+      "name": "grammar accuracy (quality, corrected sentence matches expected)",
+      "status": "INFO",
+      "detail": "3/3 (100%) | avg 8.6 s | 13.9 tok/s | truncations: 0",
+      "ts": "2026-12-26T17:27:53.926Z"
+    },
+    {
+      "group": "real-ollama-quality",
+      "name": "quality translation (English → Urdu): labels + Urdu script",
+      "status": "PASS",
+      "detail": "میں آپ کے بھر میں درس ملے گا۔",
+      "ts": "2026-12-26T17:27:58.719Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "real app: word of the day loads offline data",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:27:58.721Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "real app: vocabulary quiz builds 2 questions from saved words",
+      "status": "PASS",
+      "detail": "questions=2",
+      "ts": "2026-12-26T17:27:58.730Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "real app: vocabulary quiz check works",
+      "status": "PASS",
+      "detail": "Meticulous -> very careful about details",
+      "ts": "2026-12-26T17:27:58.732Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "real app: practice check + progress works",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:27:58.735Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "real app: history persisted all chats",
+      "status": "PASS",
+      "detail": "items=39",
+      "ts": "2026-12-26T17:27:58.738Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "real app: vocabulary save works",
+      "status": "PASS",
+      "detail": "",
+      "ts": "2026-12-26T17:27:58.741Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "memory: system free RAM before → after",
+      "status": "INFO",
+      "detail": "7464 MB → 7462 MB (total 14276 MB)",
+      "ts": "2026-12-26T17:27:59.099Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "memory: app process RSS",
+      "status": "INFO",
+      "detail": "60 MB",
+      "ts": "2026-12-26T17:27:59.099Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "memory: Ollama loaded model",
+      "status": "INFO",
+      "detail": "englishpro-ai-1.5b:latest | size 1061 MB | vram 0 MB | ctx 2048",
+      "ts": "2026-12-26T17:27:59.099Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "memory: Ollama loaded model",
+      "status": "INFO",
+      "detail": "englishpro-ai:latest | size 425 MB | vram 0 MB | ctx 1024",
+      "ts": "2026-12-26T17:27:59.099Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "memory: ollama processes (working set MB)",
+      "status": "INFO",
+      "detail": "ollama|60.3",
+      "ts": "2026-12-26T17:27:59.099Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "timing: real-model test run",
+      "status": "INFO",
+      "detail": "152 s total",
+      "ts": "2026-12-26T17:27:59.099Z"
+    },
+    {
+      "group": "real-ollama",
+      "name": "grammar summary (fast)",
+      "status": "INFO",
+      "detail": "16/20 accurate, avg 2.4 s",
+      "ts": "2026-12-26T17:27:59.099Z"
+    }
+  ]
+}

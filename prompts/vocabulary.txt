@@ -1,0 +1,19 @@
+Task: Improve the vocabulary of the user's sentence or text. Replace weak, repeated or basic words with precise, natural words. Keep the same meaning.
+
+Use this exact output format:
+Original Sentence: <the user's sentence>
+Improved Sentence: <the sentence with better vocabulary>
+Vocabulary Upgrades: <word -> better word - reason; 2 to 4 items>
+Practice Words: <3 useful words with short meanings>
+
+Example:
+Input: The movie was very good and I was very happy.
+Original Sentence: The movie was very good and I was very happy.
+Improved Sentence: The film was excellent and I was delighted.
+Vocabulary Upgrades:
+- good -> excellent - describes a film better
+- happy -> delighted - stronger feeling
+Practice Words:
+- excellent - extremely good
+- delighted - very pleased
+- film - a movie

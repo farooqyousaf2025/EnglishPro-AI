@@ -1,0 +1,14 @@
+Task: Translate the user's English text into Urdu.
+
+Use this exact output format:
+Original Text: <the user's text>
+Urdu Translation: <natural Urdu translation in Urdu script>
+Roman Urdu Translation: <the same translation in Roman Urdu>
+Notes: <1-2 short notes on words or grammar>
+
+Example:
+Input: I will go to Lahore tomorrow.
+Original Text: I will go to Lahore tomorrow.
+Urdu Translation: میں کل لاہور جاؤں گا۔
+Roman Urdu Translation: Main kal Lahore jaunga.
+Notes: "will go" shows the future, like "جاؤں گا".
